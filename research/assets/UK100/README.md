@@ -14,6 +14,7 @@ Living asset profile + monthly regime / fit audit produced from the local Ourobo
 | [`bmrg_m5_6m_audit.json`](./bmrg_m5_6m_audit.json) | BMRG M5* ~6m geometry probe |
 | [`BMRG_M15_chart_preset.md`](./BMRG_M15_chart_preset.md) | BMRG M15 chart/tester preset card |
 | [`BMRG_M5_chart_preset.md`](./BMRG_M5_chart_preset.md) | BMRG M5 chart/tester preset card |
+| [`CycleORB_M5_chart_preset.md`](./CycleORB_M5_chart_preset.md) | CycleORB M5 London cash-open preset (research, n = 94) |
 
 **Canvas cover:** [uk100-asset-profile.canvas.tsx](/Users/emili/.cursor/projects/c-Users-emili-OneDrive-Desktop-Ouroboros/canvases/uk100-asset-profile.canvas.tsx) — open beside chat.
 

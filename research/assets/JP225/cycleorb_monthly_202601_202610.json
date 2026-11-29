@@ -1,0 +1,155 @@
+{
+ "summary": {
+  "preset": "TKY 09:00+60 ee11:30 x15:25 opp buf5 atr(25, 60) volpct33 TR1.75",
+  "window": [
+   "2026-01-01",
+   "2026-11-01"
+  ],
+  "framework": {
+   "n": 75,
+   "WR": 0.5333,
+   "AW": 0.779,
+   "AL": 0.474,
+   "R": 1.643,
+   "BWR": 0.3784,
+   "BM_pp": 15.49,
+   "E_N": 0.4093,
+   "c_R": 0.0532,
+   "Leak_pp": 2.01,
+   "EF_pp": 13.48,
+   "M_pp": 11.01,
+   "zone": "ROBUST",
+   "net_R": 0.1409,
+   "sum_net_R": 10.57,
+   "PF_net": 1.573
+  },
+  "months_positive": 8,
+  "months": 10,
+  "sum_pnl_pct_simple": 10.55,
+  "compounded_pct": 10.86,
+  "max_dd_pct_trade_close": 4.2,
+  "data_last_bar": "2026-11-03 00:00:00+00:00"
+ },
+ "months": [
+  {
+   "month": "2026-01",
+   "sessions": 20,
+   "trades": 7,
+   "WR": 0.714,
+   "TP": 0,
+   "SL": 1,
+   "TIME": 6,
+   "gross_R": 0.95,
+   "net_R": 0.28,
+   "pnl_pct": 0.28
+  },
+  {
+   "month": "2026-02",
+   "sessions": 19,
+   "trades": 8,
+   "WR": 0.75,
+   "TP": 1,
+   "SL": 0,
+   "TIME": 7,
+   "gross_R": 3.41,
+   "net_R": 2.88,
+   "pnl_pct": 2.88
+  },
+  {
+   "month": "2026-03",
+   "sessions": 21,
+   "trades": 12,
+   "WR": 0.333,
+   "TP": 2,
+   "SL": 3,
+   "TIME": 7,
+   "gross_R": 1.08,
+   "net_R": 0.52,
+   "pnl_pct": 0.52
+  },
+  {
+   "month": "2026-04",
+   "sessions": 21,
+   "trades": 2,
+   "WR": 1.0,
+   "TP": 0,
+   "SL": 0,
+   "TIME": 2,
+   "gross_R": 0.76,
+   "net_R": 0.63,
+   "pnl_pct": 0.63
+  },
+  {
+   "month": "2026-05",
+   "sessions": 20,
+   "trades": 8,
+   "WR": 0.75,
+   "TP": 1,
+   "SL": 1,
+   "TIME": 6,
+   "gross_R": 4.06,
+   "net_R": 3.54,
+   "pnl_pct": 3.54
+  },
+  {
+   "month": "2026-06",
+   "sessions": 21,
+   "trades": 10,
+   "WR": 0.6,
+   "TP": 1,
+   "SL": 0,
+   "TIME": 9,
+   "gross_R": 3.79,
+   "net_R": 3.41,
+   "pnl_pct": 3.41
+  },
+  {
+   "month": "2026-07",
+   "sessions": 22,
+   "trades": 8,
+   "WR": 0.5,
+   "TP": 1,
+   "SL": 1,
+   "TIME": 6,
+   "gross_R": 1.44,
+   "net_R": 1.15,
+   "pnl_pct": 1.15
+  },
+  {
+   "month": "2026-08",
+   "sessions": 20,
+   "trades": 3,
+   "WR": 0.333,
+   "TP": 0,
+   "SL": 1,
+   "TIME": 2,
+   "gross_R": -1.12,
+   "net_R": -1.24,
+   "pnl_pct": -1.24
+  },
+  {
+   "month": "2026-09",
+   "sessions": 21,
+   "trades": 7,
+   "WR": 0.286,
+   "TP": 0,
+   "SL": 1,
+   "TIME": 6,
+   "gross_R": -1.59,
+   "net_R": -1.93,
+   "pnl_pct": -1.93
+  },
+  {
+   "month": "2026-10",
+   "sessions": 21,
+   "trades": 10,
+   "WR": 0.4,
+   "TP": 2,
+   "SL": 2,
+   "TIME": 6,
+   "gross_R": 1.78,
+   "net_R": 1.31,
+   "pnl_pct": 1.31
+  }
+ ]
+}

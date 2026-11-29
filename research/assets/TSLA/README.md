@@ -12,13 +12,16 @@ Living asset profile + 2-year monthly regime / fit audit produced from the local
 | [`bmrg_m15_6m_audit.json`](./bmrg_m15_6m_audit.json) | BMRG M15 FIXED_RR probe scorecard |
 | [`BMRG_M5_chart_preset.md`](./BMRG_M5_chart_preset.md) | BMRG M5 ~6m chart preset (Balanced 500/620 · session 15–19) |
 | [`bmrg_m5_6m_audit.json`](./bmrg_m5_6m_audit.json) | BMRG M5 FIXED_RR probe scorecard |
+| [`CycleORB_M5_chart_preset.md`](./CycleORB_M5_chart_preset.md) | CycleORB v1.06 M5 ~6m chart preset (NY 09:45+15 ORB, 2.5R, regime-filtered) — RESEARCH, broker-session dependent |
+| [`cycleorb_m5_6m_review.json`](./cycleorb_m5_6m_review.json) · [`_gated`](./cycleorb_m5_6m_review_gated.json) | CycleORB sweeps (orders at range end / broker session 14:30 UTC all year) |
+| [`cycleorb_m5_6m_audit.json`](./cycleorb_m5_6m_audit.json) · [`cycleorb_walkforward.json`](./cycleorb_walkforward.json) | CycleORB candidate deep-dive · G2 walk-forward |
 
 **Canvas covers (open beside chat):**
 - Asset profile: [tsla-asset-profile.canvas.tsx](/Users/emili/.cursor/projects/c-Users-emili-OneDrive-Desktop-Ouroboros/canvases/tsla-asset-profile.canvas.tsx)
 - BMRG M15: [bmrg-tsla-m15-preset.canvas.tsx](/Users/emili/.cursor/projects/c-Users-emili-OneDrive-Desktop-Ouroboros/canvases/bmrg-tsla-m15-preset.canvas.tsx)
 - BMRG M5: [bmrg-tsla-m5-preset.canvas.tsx](/Users/emili/.cursor/projects/c-Users-emili-OneDrive-Desktop-Ouroboros/canvases/bmrg-tsla-m5-preset.canvas.tsx)
 
-**MT5 presets:** `Experts/BMRG/Presets/BMRG-M15-TSLA-*` · `BMRG-M5-TSLA-*` · Tester `Profiles/Tester/BMRG/TSLA/`
+**MT5 presets:** `Experts/BMRG/Presets/BMRG-M15-TSLA-*` · `BMRG-M5-TSLA-*` · Tester `Profiles/Tester/BMRG/TSLA/` · `Experts/CycleORB/Presets/CycleORB-M5-TSLA-6M-NY_chart.set` · Tester `Profiles/Tester/ORB/CycleORB-M5-TSLA-6M-NY.set`
 
 Models: `regimes.rule_v1` · `fit.map_v0` · `profiles.v1`  
 Range: 2024-10-07 → 2026-10-07 · scripts: `tsla_regime_audit.py` · `bmrg_tsla_m15_6m_audit.py` · `bmrg_tsla_m5_6m_audit.py`

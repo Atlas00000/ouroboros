@@ -8,6 +8,8 @@ Living asset profile + 2-year monthly regime / fit audit + BMRG M15 chart preset
 | [`regime-audit.md`](./regime-audit.md) | Monthly H1/D1 regime shares + MATCH/MISMATCH/FRAGILE tags |
 | [`BMRG_M15_chart_preset.md`](./BMRG_M15_chart_preset.md) | BMRG M15 ~6m chart preset (TP>SL · ATR regime) |
 | [`BMRG_M5_chart_preset.md`](./BMRG_M5_chart_preset.md) | BMRG M5 ~6m chart preset (TP>SL · ATR regime) |
+| [`CycleORB_M5_review.md`](./CycleORB_M5_review.md) | CycleORB M5 ~6m review — **NO-GO** (0 / 1.43 M variants positive after costs); research-only preset `CycleORB-M5-XOM-6M-NY-RESEARCH` (≈ −0.25R / trade, demo only) |
+| [`cycleorb_m5_6m_summary.json`](./cycleorb_m5_6m_summary.json) | CycleORB sweep counts + best variants (ungated / gated session) |
 | [`bmrg_m15_6m_audit.json`](./bmrg_m15_6m_audit.json) | M15* FIXED_RR probe ladder + meanrev months |
 | [`bmrg_m5_6m_audit.json`](./bmrg_m5_6m_audit.json) | M5* FIXED_RR probe ladder + meanrev months |
 | [`profile.json`](./profile.json) | `profile.v1` snapshot |

@@ -1,0 +1,656 @@
+{
+  "v102_2026MayOct": {
+    "journal": "C:\\Users\\emili\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\CycleORB\\tester\\run_v102_NY6M_2026MayOct_journal.log",
+    "tp_lt_sl_emitted": 0,
+    "cycles": [
+      {
+        "month": "202605",
+        "pnl_pct": -4.16
+      },
+      {
+        "month": "202606",
+        "pnl_pct": 3.09
+      },
+      {
+        "month": "202607",
+        "pnl_pct": 3.46
+      },
+      {
+        "month": "202608",
+        "pnl_pct": 1.79
+      },
+      {
+        "month": "202609",
+        "pnl_pct": 5.64
+      },
+      {
+        "month": "202610",
+        "pnl_pct": -2.61
+      }
+    ],
+    "skips": {
+      "range/ATR outside band": 72,
+      "cost too high vs range": 7,
+      "cycle/last day": 6
+    },
+    "trades": 46,
+    "exits": {
+      "SL": 20,
+      "other": 15,
+      "TP": 11
+    },
+    "median_risk_pts": 122.5,
+    "mean_entry_slip_pts": 2.91,
+    "windows": {
+      "all": {
+        "with_20pt_leak": {
+          "n": 46,
+          "WR": 0.4565,
+          "AW": 1.353,
+          "AL": 0.848,
+          "R": 1.596,
+          "BWR": 0.3853,
+          "BM_pp": 7.13,
+          "E_N": 0.1849,
+          "c_R": 0.164,
+          "Leak_pp": 6.32,
+          "EF_pp": 0.81,
+          "M_pp": 13.83,
+          "zone": "FRAGILE",
+          "mean_net_R": -0.0072,
+          "sum_net_R": -0.33,
+          "PF_net": 0.987
+        },
+        "tester_only": {
+          "EF_pp": 7.13,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.1568,
+          "PF_net": 1.34
+        }
+      }
+    },
+    "monthly_R": {
+      "2026-05": -4.19,
+      "2026-06": 3.11,
+      "2026-07": 3.5,
+      "2026-08": 1.8,
+      "2026-09": 5.64,
+      "2026-10": -2.64
+    },
+    "months_positive": "4/6"
+  },
+  "v102_2024Nov_2026Oct": {
+    "journal": "C:\\Users\\emili\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\CycleORB\\tester\\run_v102_NY6M_2024Nov_2026Oct_journal.log",
+    "tp_lt_sl_emitted": 0,
+    "cycles": [
+      {
+        "month": "202411",
+        "pnl_pct": 0.96
+      },
+      {
+        "month": "202412",
+        "pnl_pct": -1.8
+      },
+      {
+        "month": "202501",
+        "pnl_pct": 0.96
+      },
+      {
+        "month": "202502",
+        "pnl_pct": 4.26
+      },
+      {
+        "month": "202503",
+        "pnl_pct": 6.43
+      },
+      {
+        "month": "202504",
+        "pnl_pct": -1.97
+      },
+      {
+        "month": "202505",
+        "pnl_pct": -6.02
+      },
+      {
+        "month": "202506",
+        "pnl_pct": -1.99
+      },
+      {
+        "month": "202507",
+        "pnl_pct": 0.94
+      },
+      {
+        "month": "202508",
+        "pnl_pct": 6.51
+      },
+      {
+        "month": "202509",
+        "pnl_pct": -2.01
+      },
+      {
+        "month": "202510",
+        "pnl_pct": 0.16
+      },
+      {
+        "month": "202511",
+        "pnl_pct": 0.45
+      },
+      {
+        "month": "202512",
+        "pnl_pct": 3.03
+      },
+      {
+        "month": "202601",
+        "pnl_pct": 0.96
+      },
+      {
+        "month": "202602",
+        "pnl_pct": 4.5
+      },
+      {
+        "month": "202603",
+        "pnl_pct": 1.9
+      },
+      {
+        "month": "202604",
+        "pnl_pct": 3.24
+      },
+      {
+        "month": "202605",
+        "pnl_pct": -4.16
+      },
+      {
+        "month": "202606",
+        "pnl_pct": 3.08
+      },
+      {
+        "month": "202607",
+        "pnl_pct": 3.48
+      },
+      {
+        "month": "202608",
+        "pnl_pct": 1.78
+      },
+      {
+        "month": "202609",
+        "pnl_pct": 5.61
+      },
+      {
+        "month": "202610",
+        "pnl_pct": -2.62
+      }
+    ],
+    "skips": {
+      "range/ATR outside band": 294,
+      "cycle/last day": 24,
+      "cost too high vs range": 26
+    },
+    "trades": 173,
+    "exits": {
+      "SL": 86,
+      "TP": 51,
+      "other": 36
+    },
+    "median_risk_pts": 141.0,
+    "mean_entry_slip_pts": 1.43,
+    "windows": {
+      "back_generated_ticks": {
+        "with_20pt_leak": {
+          "n": 48,
+          "WR": 0.375,
+          "AW": 1.697,
+          "AL": 0.927,
+          "R": 1.831,
+          "BWR": 0.3532,
+          "BM_pp": 2.18,
+          "E_N": 0.0618,
+          "c_R": 0.1145,
+          "Leak_pp": 4.04,
+          "EF_pp": -1.86,
+          "M_pp": 13.21,
+          "zone": "NEGATIVE",
+          "mean_net_R": -0.0572,
+          "sum_net_R": -2.75,
+          "PF_net": 0.912
+        },
+        "tester_only": {
+          "EF_pp": 2.18,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0573,
+          "PF_net": 1.099
+        }
+      },
+      "back_real_ticks": {
+        "with_20pt_leak": {
+          "n": 79,
+          "WR": 0.4557,
+          "AW": 1.65,
+          "AL": 0.966,
+          "R": 1.708,
+          "BWR": 0.3692,
+          "BM_pp": 8.65,
+          "E_N": 0.2342,
+          "c_R": 0.1455,
+          "Leak_pp": 5.37,
+          "EF_pp": 3.28,
+          "M_pp": 10.73,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0807,
+          "sum_net_R": 6.38,
+          "PF_net": 1.133
+        },
+        "tester_only": {
+          "EF_pp": 8.65,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.2262,
+          "PF_net": 1.43
+        }
+      },
+      "tip": {
+        "with_20pt_leak": {
+          "n": 46,
+          "WR": 0.4565,
+          "AW": 1.353,
+          "AL": 0.848,
+          "R": 1.596,
+          "BWR": 0.3853,
+          "BM_pp": 7.13,
+          "E_N": 0.1849,
+          "c_R": 0.164,
+          "Leak_pp": 6.32,
+          "EF_pp": 0.81,
+          "M_pp": 13.83,
+          "zone": "FRAGILE",
+          "mean_net_R": -0.0072,
+          "sum_net_R": -0.33,
+          "PF_net": 0.987
+        },
+        "tester_only": {
+          "EF_pp": 7.13,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.1568,
+          "PF_net": 1.34
+        }
+      },
+      "all": {
+        "with_20pt_leak": {
+          "n": 173,
+          "WR": 0.4335,
+          "AW": 1.578,
+          "AL": 0.924,
+          "R": 1.708,
+          "BWR": 0.3692,
+          "BM_pp": 6.43,
+          "E_N": 0.1742,
+          "c_R": 0.1418,
+          "Leak_pp": 5.24,
+          "EF_pp": 1.2,
+          "M_pp": 7.31,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0191,
+          "sum_net_R": 3.3,
+          "PF_net": 1.032
+        },
+        "tester_only": {
+          "EF_pp": 6.43,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.1609,
+          "PF_net": 1.307
+        }
+      }
+    },
+    "monthly_R": {
+      "2024-11": 0.95,
+      "2024-12": -1.8,
+      "2025-01": 0.94,
+      "2025-02": 4.29,
+      "2025-03": 6.46,
+      "2025-04": -2.01,
+      "2025-05": -6.08,
+      "2025-06": -2.02,
+      "2025-07": 0.96,
+      "2025-08": 6.55,
+      "2025-09": -2.03,
+      "2025-10": 0.2,
+      "2025-11": 0.47,
+      "2025-12": 3.05,
+      "2026-01": 0.96,
+      "2026-02": 4.54,
+      "2026-03": 1.91,
+      "2026-04": 3.27,
+      "2026-05": -4.19,
+      "2026-06": 3.11,
+      "2026-07": 3.5,
+      "2026-08": 1.8,
+      "2026-09": 5.64,
+      "2026-10": -2.64
+    },
+    "months_positive": "17/24"
+  },
+  "v103_2026MayOct": {
+    "journal": "C:\\Users\\emili\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\CycleORB\\tester\\run_v103_NY6M_2026MayOct_journal.log",
+    "tp_lt_sl_emitted": 0,
+    "cycles": [
+      {
+        "month": "202605",
+        "pnl_pct": -2.31
+      },
+      {
+        "month": "202606",
+        "pnl_pct": 5.1
+      },
+      {
+        "month": "202607",
+        "pnl_pct": 3.43
+      },
+      {
+        "month": "202608",
+        "pnl_pct": 1.97
+      },
+      {
+        "month": "202609",
+        "pnl_pct": 5.58
+      },
+      {
+        "month": "202610",
+        "pnl_pct": -0.56
+      }
+    ],
+    "skips": {
+      "range/ATR outside band": 72,
+      "cycle/last day": 6
+    },
+    "trades": 53,
+    "exits": {
+      "SL": 23,
+      "TP": 16,
+      "other": 14
+    },
+    "median_risk_pts": 115.0,
+    "mean_entry_slip_pts": 3.43,
+    "windows": {
+      "all": {
+        "with_20pt_leak": {
+          "n": 53,
+          "WR": 0.4717,
+          "AW": 1.498,
+          "AL": 0.864,
+          "R": 1.734,
+          "BWR": 0.3658,
+          "BM_pp": 10.59,
+          "E_N": 0.2895,
+          "c_R": 0.1754,
+          "Leak_pp": 6.42,
+          "EF_pp": 4.17,
+          "M_pp": 12.98,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0748,
+          "sum_net_R": 3.97,
+          "PF_net": 1.136
+        },
+        "tester_only": {
+          "EF_pp": 10.59,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.2502,
+          "PF_net": 1.548
+        }
+      }
+    },
+    "monthly_R": {
+      "2026-05": -2.32,
+      "2026-06": 5.13,
+      "2026-07": 3.45,
+      "2026-08": 1.97,
+      "2026-09": 5.57,
+      "2026-10": -0.54
+    },
+    "months_positive": "4/6"
+  },
+  "v103_2024Nov_2026Oct": {
+    "journal": "C:\\Users\\emili\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\CycleORB\\tester\\run_v103_NY6M_2024Nov_2026Oct_journal.log",
+    "tp_lt_sl_emitted": 0,
+    "cycles": [
+      {
+        "month": "202411",
+        "pnl_pct": 0.96
+      },
+      {
+        "month": "202412",
+        "pnl_pct": -1.77
+      },
+      {
+        "month": "202501",
+        "pnl_pct": 0.94
+      },
+      {
+        "month": "202502",
+        "pnl_pct": 4.28
+      },
+      {
+        "month": "202503",
+        "pnl_pct": 6.41
+      },
+      {
+        "month": "202504",
+        "pnl_pct": -1.99
+      },
+      {
+        "month": "202505",
+        "pnl_pct": -6.04
+      },
+      {
+        "month": "202506",
+        "pnl_pct": -2.0
+      },
+      {
+        "month": "202507",
+        "pnl_pct": 0.96
+      },
+      {
+        "month": "202508",
+        "pnl_pct": 6.48
+      },
+      {
+        "month": "202509",
+        "pnl_pct": -2.02
+      },
+      {
+        "month": "202510",
+        "pnl_pct": 3.18
+      },
+      {
+        "month": "202511",
+        "pnl_pct": 0.48
+      },
+      {
+        "month": "202512",
+        "pnl_pct": 5.02
+      },
+      {
+        "month": "202601",
+        "pnl_pct": 2.21
+      },
+      {
+        "month": "202602",
+        "pnl_pct": 4.43
+      },
+      {
+        "month": "202603",
+        "pnl_pct": 3.21
+      },
+      {
+        "month": "202604",
+        "pnl_pct": 0.86
+      },
+      {
+        "month": "202605",
+        "pnl_pct": -2.3
+      },
+      {
+        "month": "202606",
+        "pnl_pct": 5.11
+      },
+      {
+        "month": "202607",
+        "pnl_pct": 3.43
+      },
+      {
+        "month": "202608",
+        "pnl_pct": 1.97
+      },
+      {
+        "month": "202609",
+        "pnl_pct": 5.56
+      },
+      {
+        "month": "202610",
+        "pnl_pct": -0.52
+      }
+    ],
+    "skips": {
+      "range/ATR outside band": 294,
+      "cycle/last day": 24
+    },
+    "trades": 199,
+    "exits": {
+      "SL": 97,
+      "TP": 61,
+      "other": 41
+    },
+    "median_risk_pts": 138.0,
+    "mean_entry_slip_pts": 3.1,
+    "windows": {
+      "back_generated_ticks": {
+        "with_20pt_leak": {
+          "n": 48,
+          "WR": 0.375,
+          "AW": 1.7,
+          "AL": 0.927,
+          "R": 1.834,
+          "BWR": 0.3528,
+          "BM_pp": 2.22,
+          "E_N": 0.0628,
+          "c_R": 0.1145,
+          "Leak_pp": 4.04,
+          "EF_pp": -1.82,
+          "M_pp": 13.21,
+          "zone": "NEGATIVE",
+          "mean_net_R": -0.0563,
+          "sum_net_R": -2.7,
+          "PF_net": 0.914
+        },
+        "tester_only": {
+          "EF_pp": 2.22,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0582,
+          "PF_net": 1.101
+        }
+      },
+      "back_real_ticks": {
+        "with_20pt_leak": {
+          "n": 98,
+          "WR": 0.4694,
+          "AW": 1.633,
+          "AL": 1.001,
+          "R": 1.631,
+          "BWR": 0.3801,
+          "BM_pp": 8.93,
+          "E_N": 0.2351,
+          "c_R": 0.1476,
+          "Leak_pp": 5.61,
+          "EF_pp": 3.32,
+          "M_pp": 9.69,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0877,
+          "sum_net_R": 8.59,
+          "PF_net": 1.143
+        },
+        "tester_only": {
+          "EF_pp": 8.93,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.2353,
+          "PF_net": 1.443
+        }
+      },
+      "tip": {
+        "with_20pt_leak": {
+          "n": 53,
+          "WR": 0.4717,
+          "AW": 1.498,
+          "AL": 0.864,
+          "R": 1.734,
+          "BWR": 0.3658,
+          "BM_pp": 10.59,
+          "E_N": 0.2895,
+          "c_R": 0.1754,
+          "Leak_pp": 6.42,
+          "EF_pp": 4.17,
+          "M_pp": 12.98,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0748,
+          "sum_net_R": 3.97,
+          "PF_net": 1.136
+        },
+        "tester_only": {
+          "EF_pp": 10.59,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.2502,
+          "PF_net": 1.548
+        }
+      },
+      "all": {
+        "with_20pt_leak": {
+          "n": 199,
+          "WR": 0.4472,
+          "AW": 1.609,
+          "AL": 0.946,
+          "R": 1.701,
+          "BWR": 0.3703,
+          "BM_pp": 7.69,
+          "E_N": 0.2078,
+          "c_R": 0.147,
+          "Leak_pp": 5.44,
+          "EF_pp": 2.25,
+          "M_pp": 6.84,
+          "zone": "FRAGILE",
+          "mean_net_R": 0.0495,
+          "sum_net_R": 9.86,
+          "PF_net": 1.082
+        },
+        "tester_only": {
+          "EF_pp": 7.69,
+          "zone": "ROBUST",
+          "mean_net_R": 0.1966,
+          "PF_net": 1.376
+        }
+      }
+    },
+    "monthly_R": {
+      "2024-11": 0.95,
+      "2024-12": -1.78,
+      "2025-01": 0.96,
+      "2025-02": 4.32,
+      "2025-03": 6.45,
+      "2025-04": -2.0,
+      "2025-05": -6.1,
+      "2025-06": -2.01,
+      "2025-07": 0.97,
+      "2025-08": 6.54,
+      "2025-09": -2.03,
+      "2025-10": 3.21,
+      "2025-11": 0.47,
+      "2025-12": 5.04,
+      "2026-01": 2.25,
+      "2026-02": 4.47,
+      "2026-03": 3.26,
+      "2026-04": 0.89,
+      "2026-05": -2.32,
+      "2026-06": 5.13,
+      "2026-07": 3.45,
+      "2026-08": 1.97,
+      "2026-09": 5.57,
+      "2026-10": -0.54
+    },
+    "months_positive": "17/24"
+  }
+}
